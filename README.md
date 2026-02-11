@@ -1,54 +1,48 @@
-<h1 align="center">Hi 👋 I'm Julio Suárez</h1>
+<h1 align="center">👋 Hola, soy Julio Suárez</h1>
 
-<h3 align="center">🚀 Full Stack Developer | React • Node.js • Scalable Web Applications</h3>
-
-<p align="center">
-  <a href="https://juliosuarezdev.vercel.app">
-    🌍 Portfolio
-  </a>
-</p>
+<h3 align="center">🚀 Desarrollador Full Stack | React • Node.js • Aplicaciones Web Escalables</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Full+Stack+Developer;React+%26+Node+Specialist;Clean+Code+Advocate;Building+Scalable+Applications" />
+  🌍 <a href="https://juliosuarezdev.vercel.app">Ver Portfolio</a>
 </p>
 
 ---
 
-## 🧠 About Me
+## 🧠 Sobre mí
 
-💻 I build **scalable full stack web applications**  
-🔐 Experienced implementing **JWT authentication & secure APIs**  
-🧪 Testing with **Jest**  
-☁️ Deploying to **AWS & Vercel**  
-⚙️ Strong focus on **Clean Code, CI/CD & maintainable architecture**
+💻 Desarrollo **aplicaciones web full stack escalables** con React y Node.js  
+🔐 Experiencia implementando **autenticación con JWT y APIs seguras**  
+🧪 Testing con **Jest**  
+☁️ Despliegue de proyectos en **AWS y Vercel**  
+⚙️ Enfoque en **Clean Code, CI/CD y arquitectura mantenible**
 
-🎯 My goal: Deliver **high-quality software that creates real impact.**
+🎯 Mi objetivo es construir **software de alta calidad que genere impacto real**.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Stack Tecnológico
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original-wordmark.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-plain.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original-wordmark.svg" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-plain.svg" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="45"/>
 </p>
 
 ---
 
-## 📊 GitHub Stats
+## 📊 Estadísticas de GitHub
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=juliosm3&show_icons=true&theme=tokyonight&cache_seconds=1800"/>
@@ -60,18 +54,18 @@
 
 ---
 
-## 📫 Let's Connect
+## 📫 Conectemos
 
-💼 LinkedIn: [https://www.linkedin.com/in/juliosuarezmartinez/]  
+💼 LinkedIn: https://www.linkedin.com/in/juliosuarezmartinez/  
 📧 Email: juliosuarezm3@gmail.com  
 
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=juliosm3&color=blue" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=juliosm3&color=blue" alt="visitas al perfil"/>
 </p>
 
 ---
 
-<h3 align="center">⬇️ Check out my pinned projects below ⬇️</h3>
+<h3 align="center">⬇️ Revisa mis proyectos destacados abajo ⬇️</h3>
 
