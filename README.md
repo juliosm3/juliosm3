@@ -10,7 +10,7 @@
 
 ## 🧠 Sobre mí
 
-💻 Desarrollo **aplicaciones web full stack escalables** con React y Node.js  
+💻 Desarrollo **aplicaciones web full stack escalables** con **React** y **Node.js**  
 🔐 Experiencia implementando **autenticación con JWT y APIs seguras**  
 🧪 Testing con **Jest**  
 ☁️ Despliegue de proyectos en **AWS y Vercel**  
