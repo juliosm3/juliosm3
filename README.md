@@ -10,7 +10,7 @@
 
 ## 🧠 Sobre mí
 
-💻 Desarrollo **aplicaciones web full stack escalables** con **React** y **Node.js**  
+💻 Desarrollo **aplicaciones web full stack escalables** con React y Node.js  
 🔐 Experiencia implementando **autenticación con JWT y APIs seguras**  
 🧪 Testing con **Jest**  
 ☁️ Despliegue de proyectos en **AWS y Vercel**  
@@ -31,7 +31,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original-wordmark.svg" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-plain.svg" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="45"/>
@@ -42,28 +41,10 @@
 
 ---
 
-## 📊 Estadísticas de GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=juliosm3&show_icons=true&theme=tokyonight&cache_seconds=1800"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=juliosm3&layout=compact&theme=tokyonight&cache_seconds=1800"/>
-</p>
-
----
-
 ## 📫 Conectemos
 
 💼 LinkedIn: https://www.linkedin.com/in/juliosuarezmartinez/  
 📧 Email: juliosuarezm3@gmail.com  
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=juliosm3&color=blue" alt="visitas al perfil"/>
-</p>
 
 ---
 
