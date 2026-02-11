@@ -62,8 +62,8 @@
 
 ## 📫 Let's Connect
 
-💼 LinkedIn: [YOUR LINK HERE]  
-📧 Email: YOUR EMAIL  
+💼 LinkedIn: [https://www.linkedin.com/in/juliosuarezmartinez/]  
+📧 Email: juliosuarezm3@gmail.com  
 
 ---
 
